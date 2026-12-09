@@ -1,4 +1,4 @@
-<img src="https://banners.beyondco.de/Filament%20Table%20Views.png?theme=light&packageManager=composer+require&packageName=gerenuk%2Ffilament-table-views&pattern=brickWall&style=style_1&description=Saved+table+views+and+column+filters+for+your+Filament+panel&md=1&showWatermark=0&fontSize=100px&images=table" alt="Project banner">
+<img src="https://raw.githubusercontent.com/Gerenuk-LTD/filament-table-views/main/screenshots/cover.png" alt="Filament Table Views">
 
 # Filament Table Views
 
@@ -21,12 +21,13 @@ This package lets you save table views in your Filament panel, with filters that
     - [User Views Page](#user-views-page)
     - [Placing the Views Bar](#placing-the-views-bar)
     - [How Views Behave](#how-views-behave)
-5. [Testing](#testing)
-6. [Changelog](#changelog)
-7. [Contributing](#contributing)
-8. [Security Vulnerabilities](#security-vulnerabilities)
-9. [Credits](#credits)
-10. [License](#license)
+5. [Screenshots](#screenshots)
+6. [Testing](#testing)
+7. [Changelog](#changelog)
+8. [Contributing](#contributing)
+9. [Security Vulnerabilities](#security-vulnerabilities)
+10. [Credits](#credits)
+11. [License](#license)
 
 ## Version Compatibility
 
@@ -220,6 +221,32 @@ public function content(Schema $schema): Schema
 - **Links:** the open view is kept in the URL as `?view=`, so a reload keeps it open. A link with only `?view=` applies the whole view.
 - **Changed tables:** if a column, filter or rule type has been removed since a view was saved, that part of the view is dropped and the rest still loads.
 - **Visibility:** users see their own views and views shared with everyone. In a panel with tenancy, views, including shared views and favourites for everyone, belong to the tenant they were saved in.
+
+## Screenshots
+
+### Views Bar
+
+![Views Bar](https://raw.githubusercontent.com/Gerenuk-LTD/filament-table-views/main/screenshots/views-bar.png)
+
+### Unsaved Changes
+
+![Unsaved Changes](https://raw.githubusercontent.com/Gerenuk-LTD/filament-table-views/main/screenshots/unsaved-changes.png)
+
+### Save View
+
+![Save View](https://raw.githubusercontent.com/Gerenuk-LTD/filament-table-views/main/screenshots/save-view.png)
+
+### Views Slide-over
+
+![Views Slide-over](https://raw.githubusercontent.com/Gerenuk-LTD/filament-table-views/main/screenshots/manage-views.png)
+
+### Column Filters
+
+![Column Filters](https://raw.githubusercontent.com/Gerenuk-LTD/filament-table-views/main/screenshots/column-filters.png)
+
+### User Views Page
+
+![User Views Page](https://raw.githubusercontent.com/Gerenuk-LTD/filament-table-views/main/screenshots/user-views.png)
 
 ## Testing
 

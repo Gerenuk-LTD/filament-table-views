@@ -12,3 +12,4 @@
 /phpunit.xml.dist       export-ignore
 /plans                  export-ignore
 /pint.json              export-ignore
+/screenshots            export-ignore
